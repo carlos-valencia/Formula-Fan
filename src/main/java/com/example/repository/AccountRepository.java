@@ -1,7 +1,7 @@
-package com.FormulaFan.repository;
+package com.example.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
-import com.FormulaFan.entity.Account;
+import com.example.entity.Account;
 
 /**
  * This class defines an interface to be used to connect the service layer and database, for the Account entity

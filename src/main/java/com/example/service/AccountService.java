@@ -1,8 +1,8 @@
-package com.FormulaFan.service;
+package com.example.service;
 
-import com.FormulaFan.entity.Account;
-import com.FormulaFan.exception.DuplicateAccountException;
-import com.FormulaFan.repository.AccountRepository;
+import com.example.entity.Account;
+import com.example.exception.DuplicateAccountException;
+import com.example.repository.AccountRepository;
 
 import java.util.Optional;
 import org.springframework.stereotype.Service;

@@ -1,7 +1,7 @@
-package com.FormulaFan.service;
+package com.example.service;
 
-import com.FormulaFan.entity.Message;
-import com.FormulaFan.repository.MessageRepository;
+import com.example.entity.Message;
+import com.example.repository.MessageRepository;
 
 import java.util.List;
 import java.util.Optional;
